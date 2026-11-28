@@ -6,6 +6,8 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 import java.math.BigDecimal;
+
+@Entity
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
@@ -31,4 +33,3 @@ public class User {
     @Column(name = "trust_score")
     private BigDecimal trust_score;
 }
-
