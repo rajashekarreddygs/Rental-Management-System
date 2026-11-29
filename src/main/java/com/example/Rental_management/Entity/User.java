@@ -11,24 +11,25 @@ import java.math.BigDecimal;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-@Table(name = "User")
+@Table(name = "user")
 public class User {
 
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "user_id")
     private Integer user_id;
 
-    @Column(name = "full_name")
+    @Column(name = "full_name", nullable = false)
     private String full_name;
 
-    @Column(name = "email")
+    @Column(name = "email", nullable = false)
     private String email;
 
-    @Column(name = "password")
+    @Column(name = "password", nullable = false)
     private String password;
 
-    @Column(name = "phone_number")
-    private String phone_number;
+    @Column(name = "phon_number", nullable = false)
+    private String phon_number;
 
     @Column(name = "trust_score")
     private BigDecimal trust_score;
