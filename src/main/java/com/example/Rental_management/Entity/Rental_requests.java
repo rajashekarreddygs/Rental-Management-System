@@ -11,8 +11,9 @@ import java.util.Date;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-@Table(name = "Rental_requests")
+@Table(name = "RENTAL_REQUESTS")
 public class Rental_requests {
+
     @Id
     @Column(name = "request_id")
     private Integer request_id;
@@ -21,10 +22,16 @@ public class Rental_requests {
     @JoinColumn(name = "item_id")
     private Rental_items item_id;
 
+    @ManyToOne
+    @JoinColumn(name = "requesting_user_id")
+    private User requesting_user;
+
     @Column(name = "rental_start_date")
     private Date rental_start_date;
+
     @Column(name = "rental_end_date")
     private Date rental_end_date;
-    @Column(name = "rental_status")
-    private String rental_status;
+
+    @Column(name = "request_status")
+    private String request_status;
 }

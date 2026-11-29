@@ -35,10 +35,12 @@ public class Rental_requestsService {
         Rental_requests olddata = rental_requestsRepository.findById(id).orElse(null);
 
         if (olddata != null) {
+
             olddata.setItem_id(newdata.getItem_id());
+            olddata.setRequesting_user(newdata.getRequesting_user());
             olddata.setRental_start_date(newdata.getRental_start_date());
             olddata.setRental_end_date(newdata.getRental_end_date());
-            olddata.setRental_status(newdata.getRental_status());
+            olddata.setRequest_status(newdata.getRequest_status());
 
             return rental_requestsRepository.save(olddata);
         }

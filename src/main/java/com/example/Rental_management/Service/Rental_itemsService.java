@@ -35,6 +35,7 @@ public class Rental_itemsService {
         Rental_items olddata = rental_itemsRepository.findById(id).orElse(null);
 
         if (olddata != null) {
+            olddata.setUser(newdata.getUser());
             olddata.setCategory_id(newdata.getCategory_id());
             olddata.setItem_name(newdata.getItem_name());
             olddata.setItem_description(newdata.getItem_description());

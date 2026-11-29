@@ -12,7 +12,7 @@ import java.util.Date;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-@Table(name = "Rental_details")
+@Table(name = "RENTAL_DETAILS")
 public class Rental_details {
 
     @Id
@@ -21,7 +21,15 @@ public class Rental_details {
 
     @ManyToOne
     @JoinColumn(name = "request_id")
-    private Rental_requests Rental_requests;
+    private Rental_requests rental_requests;
+
+    @ManyToOne
+    @JoinColumn(name = "item_owner_id")
+    private User item_owner;
+
+    @ManyToOne
+    @JoinColumn(name = "renting_user_id")
+    private User renting_user;
 
     @Column(name = "total_rental_amount")
     private BigDecimal total_rental_amount;

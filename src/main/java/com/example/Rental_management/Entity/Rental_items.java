@@ -17,6 +17,10 @@ public class Rental_items {
     private Integer item_id;
 
     @ManyToOne
+    @JoinColumn(name = "item_owner_id")
+    private User user;
+
+    @ManyToOne
     @JoinColumn(name = "category_id")
     private Categories category_id;
 
