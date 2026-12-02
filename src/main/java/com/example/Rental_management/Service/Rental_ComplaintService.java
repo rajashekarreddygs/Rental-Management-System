@@ -2,16 +2,10 @@ package com.example.Rental_management.Service;
 
 import com.example.Rental_management.Entity.Rental_Complaint;
 import com.example.Rental_management.Repository.Rental_ComplaintRepository;
-import lombok.AllArgsConstructor;
-import lombok.Data;
-import lombok.NoArgsConstructor;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import java.util.List;
 @Service
-@AllArgsConstructor
-@Data
-@NoArgsConstructor
 public class Rental_ComplaintService {
 
     @Autowired

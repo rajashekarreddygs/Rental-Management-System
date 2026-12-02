@@ -12,18 +12,17 @@ import lombok.NoArgsConstructor;
 
 public class Rental_Complaint {
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name="complaint_id")
     private Integer complaint_id;
     @ManyToOne
     @JoinColumn(name="rental_id")
-    private Integer rental_id;
+    private Rental_details rental_id;
     @ManyToOne
     @Column(name="complaining_user_id")
-    private Integer complaining_user_id;
+    private User complaining_user_id;
     @ManyToOne
     @Column(name="reported_user_id")
-    private Integer reported_user_id;
+    private User reported_user_id;
     @Column(name="complaint_type")
     private String complaint_type;
     @Column(name="complaint_description")
