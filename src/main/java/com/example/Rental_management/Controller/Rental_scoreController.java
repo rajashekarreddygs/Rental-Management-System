@@ -12,11 +12,7 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
-@Entity
-@Data
-@NoArgsConstructor
-@AllArgsConstructor
-@RestController
+
 @RequestMapping("/Rental_score")
 public class Rental_scoreController {
     @Autowired

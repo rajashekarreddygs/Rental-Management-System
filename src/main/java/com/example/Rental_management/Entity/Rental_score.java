@@ -14,12 +14,11 @@ import java.time.LocalDateTime;
 @Data
 public class Rental_score {
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name="score_id")
     private Integer score_id;
     @ManyToOne
     @JoinColumn(name="rental_id")
-    private Integer rental_id;
+    private Rental_details rental_id;
     @Column(name="owner_rental_score")
     private BigDecimal owner_rental_score;
     @Column(name="rental_rental_score")

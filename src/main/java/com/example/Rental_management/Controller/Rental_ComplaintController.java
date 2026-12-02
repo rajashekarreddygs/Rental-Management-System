@@ -12,10 +12,6 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
-@Entity
-@AllArgsConstructor
-@Data
-@NoArgsConstructor
 @RestController
 @RequestMapping("/Rental_Complaint")
 public class Rental_ComplaintController {
