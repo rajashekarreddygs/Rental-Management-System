@@ -20,11 +20,11 @@ public class Rental_Complaint {
     private Rental_details rental_id;
 
     @ManyToOne
-    @Column(name="complaining_user_id")
+    @JoinColumn(name="complaining_user_id")
     private User complaining_user_id;
 
     @ManyToOne
-    @Column(name="reported_user_id")
+    @JoinColumn(name="reported_user_id")
     private User reported_user_id;
 
     @Column(name="complaint_type")
