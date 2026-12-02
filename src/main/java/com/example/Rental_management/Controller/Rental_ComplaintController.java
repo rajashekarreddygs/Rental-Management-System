@@ -1,16 +1,12 @@
 package com.example.Rental_management.Controller;
 
 import com.example.Rental_management.Entity.Rental_Complaint;
-import com.example.Rental_management.Repository.Rental_ComplaintRepository;
 import com.example.Rental_management.Service.Rental_ComplaintService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
-<<<<<<< HEAD
-=======
 
->>>>>>> amar
 @RestController
 @RequestMapping("/Rental_Complaint")
 public class Rental_ComplaintController {

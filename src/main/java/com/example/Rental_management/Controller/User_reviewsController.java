@@ -2,10 +2,6 @@ package com.example.Rental_management.Controller;
 
 import com.example.Rental_management.Entity.User_reviews;
 import com.example.Rental_management.Service.User_reviewsService;
-import jakarta.persistence.Entity;
-import lombok.AllArgsConstructor;
-import lombok.Data;
-import lombok.NoArgsConstructor;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 import java.util.List;

@@ -2,17 +2,11 @@ package com.example.Rental_management.Controller;
 
 import com.example.Rental_management.Entity.Rental_score;
 import com.example.Rental_management.Service.Rental_scoreService;
-import jakarta.persistence.Entity;
-import jakarta.persistence.Id;
-import lombok.AllArgsConstructor;
-import lombok.Data;
-import lombok.NoArgsConstructor;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
-
-
+@RestController
 @RequestMapping("/Rental_score")
 public class Rental_scoreController {
     @Autowired

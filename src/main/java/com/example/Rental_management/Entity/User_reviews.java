@@ -15,17 +15,22 @@ public class User_reviews {
     @Id
     @Column(name="review_id")
     private Integer review_id;
+
     @ManyToOne
-    @JoinColumn(name="rental_id")
+    @JoinColumn(name = "rental_id")
     private Rental_details rental_id;
+
     @ManyToOne
-    @JoinColumn(name="reviewer_user_id")
+    @JoinColumn(name = "reviewer_user_id")
     private User reviewer_user_id;
+
     @ManyToOne
-    @JoinColumn(name="reviewed_user_id")
+    @JoinColumn(name = "reviewed_user_id")
     private User reviewed_user_id;
+
     @Column(name="rating")
     private Integer rating;
+
     @Column(name="review_comments")
     private String review_comments;
 
