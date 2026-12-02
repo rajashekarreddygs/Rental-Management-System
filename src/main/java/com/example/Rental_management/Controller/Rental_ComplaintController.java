@@ -1,21 +1,12 @@
 package com.example.Rental_management.Controller;
 
 import com.example.Rental_management.Entity.Rental_Complaint;
-import com.example.Rental_management.Repository.Rental_ComplaintRepository;
 import com.example.Rental_management.Service.Rental_ComplaintService;
-import jakarta.persistence.Entity;
-import lombok.AllArgsConstructor;
-import lombok.Data;
-import lombok.NoArgsConstructor;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
-@Entity
-@AllArgsConstructor
-@Data
-@NoArgsConstructor
 @RestController
 @RequestMapping("/Rental_Complaint")
 public class Rental_ComplaintController {
